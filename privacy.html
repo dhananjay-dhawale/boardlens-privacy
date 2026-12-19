@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Boardlens privacy policy</title>
+  <style>
+    body {
+      margin: 5vh auto;
+      padding: 0 20px;
+      max-width: 680px;
+      color: #183a31;
+      font: 17px/1.6 system-ui;
+    }
+    h2 {
+      font-size: 21px;
+      margin-top: 1.6em;
+    }
+    a {
+      color: #116251;
+    }
+  </style>
+  <h1>Boardlens privacy policy</h1>
+  <p>Version 1.0.0 · December 18, 2026</p>
+  <p>
+    Boardlens recognizes chess diagrams and analyzes positions on your device.
+    It has no account, analytics, advertising, or developer-operated collection
+    server.
+  </p>
+  <h2>Automatic detection on X</h2>
+  <p>
+    On supported X and Twitter pages, Boardlens checks visible post images for
+    chessboards. It requests the image from X’s media server at pbs.twimg.com
+    using its existing URL, without account credentials. X receives the image
+    request and ordinary network information such as your IP address. Chrome may
+    cache the response. When you select Analyze, Boardlens reads the surrounding
+    post text or image description locally to estimate whose turn it is.
+  </p>
+  <h2>Capture and analysis</h2>
+  <p>
+    Find board and Crop temporarily capture the visible portion of the active
+    tab, which can include unrelated page content. The panel uses that capture
+    to find or crop a diagram. For page annotations it locates the matching image and may read the enclosing article text locally to estimate whose turn it is. You can also supply images and chess notation by
+    importing or pasting them. Stockfish runs locally. Copy FEN writes the
+    current position to your clipboard when you request it.
+  </p>
+  <h2>Retention and control</h2>
+  <p>
+    Boardlens keeps up to 80 image URLs and detection results in page memory.
+    Reload or close the tab to clear this image cache. To avoid repeating
+    searches, the side panel and the background analysis document each cache up
+    to 24 completed chess positions and their lines in memory. Feed entries are
+    isolated by page and may remain until evicted or the background document
+    closes. No results are written to extension storage. Close the side panel to
+    discard its working position and image data. Your original files, browser
+    cache and clipboard are separate. You can restrict site access or remove
+    Boardlens in Chrome’s extension settings.
+  </p>
+  <p>
+    Boardlens does not send captures, text, positions or engine results to the
+    developer. It does not sell personal data or use it for advertising.
+    Boardlens uses information only to provide chess recognition and analysis,
+    in compliance with the
+    <a
+      href="https://developer.chrome.com/docs/webstore/program-policies/policies"
+      >Chrome Web Store User Data Policy</a
+    >, including its Limited Use requirements.
+  </p>
+  <p>
+    For privacy questions, use the developer contact on the Boardlens Chrome Web
+    Store listing.
+  </p>
+</html>
